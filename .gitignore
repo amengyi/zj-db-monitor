@@ -1,0 +1,4 @@
+secrets.toml
+db_monitor_history.db
+__pycache__/
+.DS_Store
